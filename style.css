@@ -1,0 +1,145 @@
+/*--------------------------------
+    Base
+--------------------------------*/
+body {
+    font-family: "Inter","Noto Sans JP",sans-serif;
+    margin: 0;
+    color: #222;
+    background: #fafafa;
+    line-height: 1.6;
+}
+
+section {
+    padding: 100px 20px;
+}
+
+/*--------------------------------
+    Header
+--------------------------------*/
+.header {
+    padding: 24px;
+    background: #fff;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.header__title {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/*--------------------------------
+    Hero
+--------------------------------*/
+.apple-hero {
+    text-align: center;
+    padding: 160px 20px;
+    background: #f5f5f5;
+}
+
+.apple-hero h1 {
+    font-size: 56px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.apple-hero p {
+    font-size: 22px;
+    color: #666;
+}
+
+/*--------------------------------
+    Service
+--------------------------------*/
+.service {
+    display: flex;
+    gap: 30px;
+    padding: 100px 20px;
+}
+
+.service__item {
+    background: #fff;
+    padding: 40px 20px;
+    flex: 1;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/*--------------------------------
+    Products
+--------------------------------*/
+.product h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.products__grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    padding: 0 20px;
+}
+.product {
+    background: #fff;
+    padding: 40px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/*--------------------------------
+    CTA
+--------------------------------*/
+.cta {
+    text-align: center;
+    padding: 100px 20px;
+}
+.cta__button {
+    background: #000;
+    color: #fff;
+    padding: 18px 40px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+.cta__button:hover{
+    opacity: 0.8;
+}
+
+/*--------------------------------
+    Footer
+--------------------------------*/
+.footer {
+    background: #fff;
+    text-align: center;
+    padding: 30px;
+    border-top: 1px solid #eee;
+    color: #666;
+}
+
+/*--------------------------------
+    Responsive
+--------------------------------*/
+@media (max-width: 768px) {
+    .apple-hero h1 {font-size: 36px;}
+    .apple-hero p {font-size: 18px};
+    .service { 
+        flex-direction: column;
+    }
+    .service__item {
+        padding: 30px 20px;
+    }
+}
+
+
+
